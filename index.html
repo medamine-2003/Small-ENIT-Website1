@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ENIT - Portail Étudiant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-4">
+          <img src="logo-enit.jfif" alt="ENIT" class="h-14 rounded-lg" />
+          <div class="hidden sm:block">
+            <p class="font-bold text-[#003399] text-lg">ENIT</p>
+            <p class="text-xs text-gray-500">École Nationale d'Ingénieurs de Tunis</p>
+          </div>
+        </div>
+        <nav class="flex gap-8 text-sm">
+          <a href="#news" class="nav-link">Actualités</a>
+          <a href="#events" class="nav-link">Événements</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero text-white py-16">
+      <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center gap-12 relative z-10">
+        <div class="flex-1 space-y-5">
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+            Portail Étudiant
+            <span class="text-[#ffcc00]">ENIT</span>
+          </h1>
+          <p class="text-blue-100 text-lg max-w-md">
+            Découvrez les dernières actualités et événements de votre école d'ingénieurs.
+          </p>
+        </div>
+        <img src="enit.jfif" alt="ENIT Campus" class="hero-img w-full md:w-80" />
+      </div>
+    </section>
+
+    <!-- Actualités -->
+    <section id="news" class="py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="section-title">Actualités</h2>
+
+        <div class="form-container">
+          <h3 class="font-semibold text-[#003399] text-lg mb-5">Publier une actualité</h3>
+          <form id="news-form" class="grid gap-4 md:grid-cols-2">
+            <select id="news-cat" class="form-input" required>
+              <option value="">Sélectionner une catégorie</option>
+              <option value="INSCRIPTION">Inscription</option>
+              <option value="DOCTORAT">Doctorat</option>
+              <option value="STAGES">Stages</option>
+              <option value="CONCOURS">Concours</option>
+            </select>
+            <input id="news-titre" class="form-input" placeholder="Titre de l'actualité" required />
+            <input id="news-img" class="form-input md:col-span-2" placeholder="URL de l'image (optionnel)" />
+            <textarea id="news-resume" class="form-input md:col-span-2" placeholder="Description de l'actualité..." rows="3" required></textarea>
+            <div class="md:col-span-2 flex items-center gap-4">
+              <button type="submit" class="btn">Publier</button>
+              <p id="news-form-msg" class="text-sm"></p>
+            </div>
+          </form>
+        </div>
+
+        <div id="news-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- Événements -->
+    <section id="events" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="section-title">Événements à venir</h2>
+
+        <div class="form-container" style="background: #f8fafc;">
+          <h3 class="font-semibold text-[#003399] text-lg mb-5">Ajouter un événement</h3>
+          <form id="event-form" class="grid gap-4 md:grid-cols-2">
+            <input id="event-titre" class="form-input" placeholder="Nom de l'événement" required />
+            <input id="event-date" class="form-input" placeholder="Date (ex: 25 Mars 2025)" required />
+            <input id="event-img" class="form-input md:col-span-2" placeholder="URL de l'image (optionnel)" />
+            <div class="md:col-span-2 flex items-center gap-4">
+              <button type="submit" class="btn">Ajouter</button>
+              <p id="event-form-msg" class="text-sm"></p>
+            </div>
+          </form>
+        </div>
+
+        <div id="events-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-white py-10 text-center">
+      <p class="font-semibold text-lg">ENIT</p>
+      <p class="text-blue-200 text-sm mt-1">École Nationale d'Ingénieurs de Tunis</p>
+      <p class="text-blue-300 text-xs mt-4">© 2025 - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
